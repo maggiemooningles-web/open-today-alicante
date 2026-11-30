@@ -1,6 +1,6 @@
 {
   "version": "12.2.0",
-  "checkedAt": "2026-11-30T08:40:57.277Z",
+  "checkedAt": "2026-11-30T14:24:20.618Z",
   "status": "combined-refresh-with-review",
   "automaticMode": "combined-open-data-first-party-osm-refresh",
   "note": "Combined report: official/first-party enrichment is merged with the latest discovery dataset; unverified discovery records remain excluded from Open Now until their hours are verified.",
@@ -134,5 +134,11 @@
     "unconfirmedRecords": 2776,
     "verifiedOrCheckedWithin24h": 0,
     "refreshCadence": "Every 6 hours; the page itself checks the published dataset about every 10 minutes."
+  },
+  "scopeCleanup": {
+    "scope": "OpenStreetMap Province of Alicante area",
+    "before": 3134,
+    "after": 3134,
+    "removedOutOfScope": 0
   }
 }
