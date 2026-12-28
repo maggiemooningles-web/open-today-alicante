@@ -167937,7 +167937,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/4063643396"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-5170274885",
@@ -167985,7 +167989,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/5170274885"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-5545710822",
@@ -168033,7 +168041,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/5545710822"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-13078220437",
@@ -168081,7 +168093,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/13078220437"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14431018004",
@@ -168129,7 +168145,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14431018004"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14435659314",
@@ -168177,7 +168197,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14435659314"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14435821701",
@@ -168225,7 +168249,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14435821701"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14442082602",
@@ -168273,7 +168301,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14442082602"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14453607017",
@@ -168321,7 +168353,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14453607017"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14455006287",
@@ -168369,7 +168405,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14455006287"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14455986124",
@@ -168417,7 +168457,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14455986124"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14465583419",
@@ -168465,7 +168509,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14465583419"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14472461938",
@@ -168513,7 +168561,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14472461938"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14491599435",
@@ -168561,7 +168613,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14491599435"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14502123804",
@@ -168609,7 +168665,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14502123804"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14503261844",
@@ -168657,7 +168717,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14503261844"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14504137414",
@@ -168705,7 +168769,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14504137414"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14504137415",
@@ -168753,7 +168821,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14504137415"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14508151484",
@@ -168801,7 +168873,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14508151484"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14502132771",
@@ -168849,7 +168925,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14502132771"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14511513314",
@@ -168897,7 +168977,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14511513314"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14511513315",
@@ -168945,7 +169029,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14511513315"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14513137146",
@@ -168993,7 +169081,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14513137146"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14522657001",
@@ -169041,7 +169133,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14522657001"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-2318207974",
@@ -169089,7 +169185,11 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/2318207974"
+    ],
+    "confirmations": 0
   },
   {
     "id": "osm-node-14504137416",
@@ -169137,6 +169237,10 @@
       "status": "discovered",
       "hoursVerified": false
     },
-    "weeklyHours": null
+    "weeklyHours": null,
+    "sources": [
+      "https://www.openstreetmap.org/node/14504137416"
+    ],
+    "confirmations": 0
   }
 ]
